@@ -1,4 +1,4 @@
-VERSION ?= 0.1.6
+VERSION ?= 0.1.7
 IMAGE   ?= myykps-portal
 
 .PHONY: mirror check serve image
